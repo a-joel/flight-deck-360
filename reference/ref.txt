@@ -1,0 +1,28 @@
+Module 06 end assignment - FlightDeck360: A Full-Stack Flight Ticket Management System using the MERN Stack
+
+📄 Assignment Description: 
+                        In this comprehensive MERN Stack assignment, you are tasked with engineering a Flight Ticket Management System that streamlines the booking lifecycle for two user roles — Passenger and Admin — using secure and scalable architecture principles.
+
+🔧 Backend Development Scope:
+                                (Node.js, Express, MongoDB): You are required to architect and implement RESTful APIs supporting: User Authentication & Authorization Role-based access control (RBAC) using JWT Secure login and registration for both Admin and Passenger roles Admin Functionalities Perform CRUD operations on flight data Post flight details including number, name, route, and schedule Approve or reject booking requests from passengers Update ticket status (e.g., Pending, Approved, Rejected) Passenger Functionalities View available flights Search/filter flights based on source, destination, and journey date Book tickets for one or more passengers with optional assistance View and track the status of booking requests Data Models Flight Model: flightNumber, flightName, from, to, journeyDateTime Passenger Model: name, contactNumber, email, numberOfTravellers, assistanceRequired Booking Model: passengerName, contact, email, flightNumber, journeyDate, from, to, totalPassengers 
+
+💻 Frontend Development Scope (React.js):
+                                        Design and develop an intuitive and responsive interface that supports: Authentication Pages – Login/Register (Role-based redirect) Protected Routing based on user type Reusable Navbar Component (Displays dynamic links based on authentication state) Home Page – Overview and user-specific content Flights Page – Search, view, and filter available flights Booking Form – Submit booking requests with required inputs Manage Booking Page Passenger View: View ticket status Admin View: Approve/reject requests and manage bookings 
+
+🌐 Deployment Guidelines: 
+                        Deploy the backend service using Render.com 
+                        Deploy the frontend via GitHub Pages Ensure both deployments are accessible and properly integrated
+
+
+Routes - Users rotes: 
+                        1. GET - /api/Users - To see all users
+                        2. POST - /api/users/auth/register - for new user registraion
+                        3. POST - /api/users/auth/login - For Login into the website
+                        4. DELETE - /api/users/delete-user/:id - To delete a user account
+                        5. PUT - /api/users/update-user/:id - To update a user credentials
+
+        Fligh ticket booking routes:
+                        1. GET - /api/booking - To get the all tickets booked till now
+                        2. POST - /api/booking/book-ticket - To book a new ticket
+                        3. PUT - /api/booking/update-ticket/:id - To update any fields in the document
+                        4. DELETE - /api/booking/delete-ticket/:id - To delete the ticket in the schema

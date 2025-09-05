@@ -1,0 +1,211 @@
+/* NotFound.css */
+
+.not-found-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  padding: 20px;
+  margin: 0;
+  text-align: center;
+}
+
+.not-found-content {
+  max-width: 600px;
+  padding: 40px 20px;
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* Illustration */
+.illustration {
+  position: relative;
+  height: 120px;
+  margin: 30px auto;
+  width: 300px;
+  overflow: hidden;
+}
+
+.plane {
+  font-size: 60px;
+  position: absolute;
+  top: 50%;
+  left: -60px;
+  animation: flyAcross 6s infinite linear;
+}
+
+.cloud {
+  position: absolute;
+  font-size: 30px;
+  opacity: 0.8;
+  animation: float 8s infinite ease-in-out;
+}
+
+.cloud-1 {
+  top: 10px;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.cloud-2 {
+  top: 40px;
+  left: 50%;
+  animation-delay: 2s;
+  font-size: 24px;
+}
+
+.cloud-3 {
+  top: 20px;
+  left: 80%;
+  animation-delay: 4s;
+}
+
+@keyframes flyAcross {
+  0% {
+    left: -60px;
+    transform: rotate(10deg);
+  }
+  50% {
+    transform: rotate(-5deg);
+  }
+  100% {
+    left: 100%;
+    transform: rotate(10deg);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* Text Styling */
+.error-code {
+  font-size: 100px;
+  color: #2b6cb0;
+  margin: 0;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.error-title {
+  font-size: 28px;
+  color: #1a202c;
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+.error-message {
+  font-size: 16px;
+  color: #4a5568;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0 auto 30px;
+}
+
+/* Buttons */
+.cta-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.btn {
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-primary {
+  background: #2b6cb0;
+  color: white;
+  box-shadow: 0 4px 10px rgba(43, 108, 176, 0.3);
+}
+
+.btn-primary:hover {
+  background: #1e40af;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(43, 108, 176, 0.4);
+}
+
+.btn-secondary {
+  background: #e2e8f0;
+  color: #2d3748;
+}
+
+.btn-secondary:hover {
+  background: #cbd5e0;
+  transform: translateY(-2px);
+}
+
+/* Footer */
+.not-found-footer {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #718096;
+}
+
+.not-found-footer a {
+  color: #2b6cb0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.not-found-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .error-code {
+    font-size: 70px;
+  }
+
+  .error-title {
+    font-size: 24px;
+  }
+
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .illustration {
+    width: 250px;
+  }
+
+  .plane {
+    font-size: 40px;
+  }
+
+  .cloud {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,210 @@
+/* BookFlight.css */
+
+.book-flight-page {
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.booking-container {
+  max-width: 720px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.booking-heading {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a202c;
+  padding: 30px 20px 20px;
+  margin: 0;
+  background: linear-gradient(135deg, #2b6cb0, #3182ce);
+  color: white;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.empty-state {
+  text-align: center;
+  font-size: 18px;
+  color: #718096;
+  font-style: italic;
+  padding: 60px 20px;
+}
+
+/* Ticket Cards */
+.tickets-list {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ticket-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ticket-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+}
+
+.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  border-bottom: 1px dashed #cbd5e0;
+  padding-bottom: 8px;
+}
+
+.ticket-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2d3748;
+  margin: 0;
+}
+
+.flight-number {
+  font-size: 14px;
+  background: #4a5568;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.ticket-body {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  font-size: 15px;
+  color: #4a5568;
+}
+
+.ticket-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.ticket-row.price-row {
+  font-weight: 600;
+  color: #2b6cb0;
+}
+
+.price {
+  font-size: 1.1rem;
+}
+
+.status {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.status.scheduled {
+  background-color: #c6f6d5;
+  color: #276749;
+}
+
+.status.cancelled {
+  background-color: #fed7d7;
+  color: #9b2c2c;
+}
+
+/* Booking Summary */
+.booking-summary {
+  padding: 20px;
+  background: #edf2f7;
+  border-top: 1px solid #cbd5e0;
+  margin-top: 20px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.grab-flight {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+}
+
+.total {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1a202c;
+}
+
+.total-amount {
+  color: #2b6cb0;
+  font-weight: 700;
+}
+
+.summary-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-secondary {
+  background: #e2e8f0;
+  color: #4a5568;
+}
+
+.btn-secondary:hover {
+  background: #cbd5e0;
+}
+
+.btn-primary {
+  background: #2b6cb0;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #2c5282;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .booking-heading {
+    font-size: 24px;
+    padding: 20px;
+  }
+
+  .ticket-body {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-actions {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

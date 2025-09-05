@@ -1,0 +1,54 @@
+.main-container {
+  /* Set width between 80% and 900px max */
+  width: 80%;
+  max-width: 900px;
+
+  /* Center the container on the page */
+  margin: 70px auto;          /* 👈 This centers it! */
+
+  /* Keep your existing styles */
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Optional: add shadow for depth */
+
+  /* Flex for internal layout */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-images{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+}
+
+
+.home-images img {
+        width: 350px;
+        height: 120px;
+}
+.home-images img:hover{
+        cursor: pointer;
+
+}
+
+@media (max-width: 428px) {
+        .home-images {
+                display: flex;
+                flex-direction: column;
+        }  
+
+        .home-images img {
+                width: 300px;
+        }
+
+        .main-container {
+                width: 100%;
+        }
+
+        .main-container h2 {
+                font-size: 16px;
+        }
+}
