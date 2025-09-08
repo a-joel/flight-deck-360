@@ -51,6 +51,8 @@ const Flight = () => {
   });
 
   const book = (flight) => {
+    console.log(flight);
+    
     dispatch(bookTicket(flight));
     navigate('/book-flight');
   };
@@ -63,6 +65,8 @@ const Flight = () => {
     );
   }
 
+  console.log(flights);
+  
   return (
     <div className="flights-page">
       <h1 className="flights-heading">✈️ Available Flights</h1>

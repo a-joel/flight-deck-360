@@ -27,6 +27,8 @@ const App = () => {
 
           <Route path='/bookings' element={<><ProtectedRoute><BookFlight /></ProtectedRoute></>} />
 
+          <Route path='book-flight' element={<><ProtectedRoute><BookFlight /></ProtectedRoute></>} />
+
           <Route path='/change-password' element={<><ProtectedRoute><ChangePassword /></ProtectedRoute></>} />
 
           <Route path='book-flight' element={<><ProtectedRoute><BookFlight /></ProtectedRoute></>} /> 
